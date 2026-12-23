@@ -52,7 +52,9 @@ Requirements:
 Every client then goes through the same approval:
 
 1. The client opens driftnet's authorization page in the browser. The user
-   checks that the page names the client they are connecting.
+   checks that the site or program shown as getting the access is the one they
+   are connecting. For Antigravity that is `antigravity.google`. The client name
+   on the page is not verified.
 2. In the app, under Settings → AI access (remote MCP), the user taps
    Create connection code and enters the code on that page. Signing in there
    with Google or Facebook is not enough without a code. A code lasts 10

@@ -33,7 +33,7 @@ Let Antigravity search and read the links you saved with the [driftnet](https://
    ```
 
 3. Start the sign-in. In the CLI, run `/plugin`, expand driftnet under **Installed**, and choose **Sign in**. In the Antigravity app, open **Plugins > Installed** and sign in to driftnet.
-4. Your browser opens driftnet's authorization page. Check that it names Google Antigravity.
+4. Your browser opens driftnet's authorization page. Check that it says the access goes to `antigravity.google`. The page also shows the name Google Antigravity, but driftnet does not verify names.
 5. Back in the driftnet app, on the same settings page, tap **Create connection code**, then enter the code on the authorization page. Signing in there with Google or Facebook is not enough without a code. A code lasts 10 minutes, works once, and connects one assistant.
 6. Read the permissions, then choose **Allow**.
 7. If Antigravity asks for an authorization code, copy it from the browser page and paste it into Antigravity. This is not the connection code. The connection code goes only on driftnet's page, never into a chat.
@@ -109,7 +109,7 @@ Still stuck? See [support](https://driftnetapp.com/en/support/).
    ```
 
 3. 開始登入。用 CLI 的話，執行 `/plugin`，在 **Installed** 展開 driftnet，選 **Sign in**。用 Antigravity App 的話，打開 **Plugins > Installed**，在 driftnet 登入。
-4. 瀏覽器會打開 driftnet 的授權頁。先確認頁面上寫的是 Google Antigravity。
+4. 瀏覽器會打開 driftnet 的授權頁。先確認取得存取權的是 `antigravity.google`。頁面上也會寫 Google Antigravity，但那是對方自己填的名稱，driftnet 沒有查證。
 5. 回到 driftnet App 的同一個設定頁，按**建立連線碼**，再把連線碼輸入授權頁。只在那一頁用 Google 或 Facebook 登入不夠，一定要有連線碼。連線碼 10 分鐘內有效，只能用一次，每個助理各要一組。
 6. 看清楚頁面列出的權限，再按**允許**。
 7. 如果 Antigravity 要你輸入 authorization code，從瀏覽器頁面複製，貼回 Antigravity。這和連線碼不同。連線碼只能輸入 driftnet 的授權頁，不要貼到對話裡。
@@ -117,7 +117,7 @@ Still stuck? See [support](https://driftnetapp.com/en/support/).
 
 ### 存連結
 
-Antigravity 會要求哪些權限，由它自己決定，這個外掛改不了。如果授權頁只列出搜尋和讀取，這個連接就不能用 `save_link`。重新登入時頁面也列出存連結，才會有用。在那之前，請直接在 iPhone 上把連結分享到 driftnet。可以存的時候，連結會先放在收件匣，打開 driftnet App 才會收進收藏。
+Antigravity 會要求哪些權限，由它自己決定，這個外掛改不了。如果授權頁只列出搜尋和讀取，這個連接就不能用 `save_link`。除非重新登入時頁面也列出存連結，否則重新登入也沒有用。這種情況下，請直接在 iPhone 上把連結分享到 driftnet。如果可以存，連結會先放在收件匣，打開 driftnet App 才會收進收藏。
 
 ### 隱私
 
@@ -185,8 +185,8 @@ agy plugin install https://github.com/KevinChu1110/driftnet-antigravity-plugin
    ```
 
 3. サインインを始めます。CLI では `/plugin` を実行し、**Installed** の driftnet を展開して **Sign in** を選びます。Antigravity アプリでは **Plugins > Installed** を開き、driftnet にサインインします。
-4. ブラウザで driftnet の認可ページが開きます。Google Antigravity と表示されていることを確認してください。
-5. driftnet アプリの同じ設定画面に戻り、**接続コードを作成**をタップして、そのコードを認可ページに入力します。このページで Google や Facebook にログインするだけでは不十分で、必ずコードが必要です。コードの有効期間は 10 分、使えるのは 1 回だけで、アシスタントごとに 1 つ必要です。
+4. ブラウザで driftnet の認可ページが開きます。アクセス権を受け取る相手が `antigravity.google` であることを確認してください。Google Antigravity という名前も表示されますが、これは接続元が名乗っている名前で、driftnet は確認していません。
+5. driftnet アプリの同じ設定画面に戻り、**接続コードを作成**をタップして、そのコードを認可ページに入力します。このページで Google や Facebook を使ってサインインするだけでは不十分で、必ずコードが必要です。コードの有効期間は 10 分、使えるのは 1 回だけで、アシスタントごとに 1 つ必要です。
 6. 表示された権限を確認してから、**許可する**を選びます。
 7. Antigravity に authorization code を求められたら、ブラウザのページからコピーして Antigravity に貼り付けます。これは接続コードとは別のものです。接続コードは driftnet のページにだけ入力し、チャットには貼り付けないでください。
 8. Antigravity に driftnet のコレクションの検索を頼みます。例：driftnet に保存したリンクから MCP の記事を探して
@@ -220,7 +220,7 @@ agy plugin install https://github.com/KevinChu1110/driftnet-antigravity-plugin
 | --- | --- |
 | Antigravity が再サインインを求める（`401`） | 接続が終了しています。AI アクセスをオフにした、デバイスを取り消した、パスフレーズで復元した、30 日間使わなかった、などが原因です。AI アクセスがオンか確認し、新しい接続コードでサインインしてください。 |
 | このコードは使用できません | 新しいコードを作成し、10 分以内に入力してください。それでも使えない場合は、プランが Lite 以上か確認してください。 |
-| アプリで確認してください | ウェブでのログインは済んでいますが、接続コードがまだです。アプリで作成したコードを入力してください。 |
+| アプリで確認してください | ウェブでのサインインは済んでいますが、接続コードがまだです。アプリで作成したコードを入力してください。 |
 | この接続リクエストに問題があります | ページを閉じ、Antigravity からサインインをやり直してください。 |
 | `AI access requires the Lite plan or above` | driftnet アプリでアップグレードしてから、もう一度試してください。 |
 | `The shared index is empty` | driftnet アプリを開いて AI アクセスがオンか確認し、アップロードが終わってから試してください。 |
@@ -261,7 +261,7 @@ agy plugin install https://github.com/KevinChu1110/driftnet-antigravity-plugin
    ```
 
 3. 로그인을 시작합니다. CLI에서는 `/plugin`을 실행하고 **Installed**에서 driftnet을 펼친 다음 **Sign in**을 선택합니다. Antigravity 앱에서는 **Plugins > Installed**를 열고 driftnet에 로그인합니다.
-4. 브라우저에 driftnet 승인 페이지가 열립니다. Google Antigravity라고 표시되는지 확인하세요.
+4. 브라우저에 driftnet 승인 페이지가 열립니다. 액세스 권한을 받는 곳이 `antigravity.google`인지 확인하세요. Google Antigravity라는 이름도 표시되지만, 연결하는 쪽이 스스로 붙인 이름이며 driftnet이 확인한 것이 아닙니다.
 5. driftnet 앱의 같은 설정 화면으로 돌아가 **연결 코드 만들기**를 누르고, 그 코드를 승인 페이지에 입력합니다. 이 페이지에서 Google이나 Facebook으로 로그인하는 것만으로는 부족하며 반드시 코드가 있어야 합니다. 코드는 10분 동안 한 번만 쓸 수 있고, 어시스턴트마다 하나씩 필요합니다.
 6. 표시된 권한을 확인한 다음 **허용**을 선택합니다.
 7. Antigravity가 authorization code를 요구하면 브라우저 페이지에서 복사해 Antigravity에 붙여 넣습니다. 이것은 연결 코드와 다릅니다. 연결 코드는 driftnet 페이지에만 입력하고 대화창에는 붙여 넣지 마세요.
@@ -294,7 +294,7 @@ agy plugin install https://github.com/KevinChu1110/driftnet-antigravity-plugin
 
 | 표시되는 내용 | 해결 방법 |
 | --- | --- |
-| Antigravity가 다시 로그인하라고 함(`401`) | 연결이 끝났습니다. AI 액세스를 껐거나, 기기 승인을 취소했거나, 암호 문구로 복구했거나, 30일 동안 사용하지 않은 경우입니다. AI 액세스가 켜져 있는지 확인하고 새 연결 코드로 다시 로그인하세요. |
+| Antigravity가 다시 로그인하라고 함(`401`) | 연결이 끝났습니다. AI 액세스를 껐거나, 기기를 해지했거나, 암호 문구로 복구했거나, 30일 동안 사용하지 않은 경우입니다. AI 액세스가 켜져 있는지 확인하고 새 연결 코드로 다시 로그인하세요. |
 | 이 코드를 사용할 수 없습니다 | 새 코드를 만들어 10분 안에 입력하세요. 그래도 안 되면 요금제가 Lite 이상인지 확인하세요. |
 | 앱에서 확인하세요 | 웹 로그인은 되었지만 연결 코드가 아직 없습니다. 앱에서 만든 코드를 입력하세요. |
 | 이 연결 요청에 문제가 있습니다 | 페이지를 닫고 Antigravity에서 로그인을 다시 시작하세요. |
@@ -337,7 +337,7 @@ Permite que Antigravity busque y lea los enlaces que guardaste con la app [drift
    ```
 
 3. Inicia sesión. En la CLI, ejecuta `/plugin`, despliega driftnet en **Installed** y elige **Sign in**. En la app Antigravity, abre **Plugins > Installed** e inicia sesión en driftnet.
-4. El navegador abre la página de autorización de driftnet. Comprueba que aparece Google Antigravity.
+4. El navegador abre la página de autorización de driftnet. Comprueba que el acceso lo recibe `antigravity.google`. La página también muestra el nombre Google Antigravity, pero driftnet no comprueba los nombres.
 5. Vuelve a la misma pantalla de ajustes de la app driftnet, toca **Crear código de conexión** e introduce el código en la página de autorización. Iniciar sesión allí con Google o Facebook no basta: hace falta un código. Dura 10 minutos, sirve una sola vez y conecta un solo asistente.
 6. Lee los permisos y elige **Permitir**.
 7. Si Antigravity te pide un authorization code, cópialo de la página del navegador y pégalo en Antigravity. No es el código de conexión. El código de conexión solo se introduce en la página de driftnet, nunca en un chat.
