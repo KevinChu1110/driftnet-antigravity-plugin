@@ -1,1 +1,21 @@
-{"$schema": "https://antigravity.google/schemas/v1/plugin.json", "author": {"name": "Kevin Chu", "url": "https://driftnetapp.com"}, "description": "Search, read, and save to your driftnet collection of saved links from group chats and the web, via the hosted driftnet MCP server.", "displayName": "driftnet", "homepage": "https://driftnetapp.com", "keywords": ["driftnet", "saved-links", "bookmarks", "knowledge-base", "mcp"], "license": "MIT", "logo": "assets/logo.svg", "name": "driftnet", "repository": "https://github.com/KevinChu1110/driftnet", "suggestedPrompts": ["Find that article I saved about MCP servers", "幫我找之前存的那篇 MCP 文章", "保存したリンクから探して"], "version": "0.1.1"}
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "driftnet",
+  "displayName": "driftnet",
+  "version": "0.2.0",
+  "description": "Search and read the links you saved with the driftnet iPhone app, through driftnet's hosted MCP server. Needs a Lite plan or above.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Find the article I saved in driftnet about MCP servers",
+    "幫我從 driftnet 收藏找之前存的那篇 MCP 文章",
+    "driftnet に保存したリンクから MCP の記事を探して"
+  ],
+  "author": {
+    "name": "Kevin Chu",
+    "url": "https://driftnetapp.com"
+  },
+  "homepage": "https://driftnetapp.com",
+  "repository": "https://github.com/KevinChu1110/driftnet-antigravity-plugin",
+  "license": "MIT",
+  "keywords": ["driftnet", "saved-links", "bookmarks", "knowledge-base", "mcp"]
+}

@@ -1,1 +1,7 @@
-{"mcpServers":{"driftnet":{"serverUrl":"https://driftnet-pro.vercel.app/mcp"}}}
+{
+  "mcpServers": {
+    "driftnet": {
+      "serverUrl": "https://api.driftnetapp.com/mcp"
+    }
+  }
+}
